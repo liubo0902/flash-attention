@@ -1,65 +1,106 @@
 # FA3 HD256 split PR validation
 
-Backward evidence was refreshed on 2026-12-10 using #109 at 12b3ff050b69b73cb6b6d583ccf0852671383fe4 and upstream v2.8.2 at 01983decf4242997106bf5200df05797117f25cd. All builds pin Actlize to 6f21eb9206629c0abd1bee454157a1958ba7a9fe. Runtime measurements used ZW-M890P and the SM89-compatible compiler route.
+## Backward #109 at 3293481
 
-The 38 synthetic training cases use BF16, 16 query heads, two key-value heads, head dimension 256 and full causal attention. The benchmark calls the FlashAttention operator and measures the forward and backward portions with device events. It reports the median of the same-card A/B/B/A rounds and the maximum allocated memory during the forward/backward call, including caller inputs. OpenOPForge replays the public Python operator/autograd path with the full builds and alternates pair order. Its latency comes from Asys operator time.
+This retest on 2026-12-10 uses #109 at 32934812b12d1ab650335e9d673a4209bd8548fd and upstream v2.8.2 compiled from 01983decf4242997106bf5200df05797117f25cd. Runtime measurements used ZW-M890P with the default QSA-disabled build and the SM89-compatible compiler route.
 
-Speedup divides upstream time by candidate time. Geometric mean averages log speedups. Total-time divides the sum of upstream times by the sum of candidate times.
+### Packed Q and fixed-length K/V
 
-## Backward #109
+The regression test uses BF16 causal GQA with packed Q (257, 16, 256) and fixed-length K and V (1, 257, 2, 256). The test reproduces the undefined-tensor storage error on the prior opt-in build and passes on the fixed opt-in build. Output and gradients agree with a full CPU FP32 reference. Output, LSE, dQ, dK and dV match bitwise across repeats. Autograd and the public backward operator return bitwise-identical gradients, and the public operator returns the expected eight slots.
 
-Across 19 deterministic workloads, backward speedup was **9.11×** geometric mean and **9.92×** total-time. Across 19 nondeterministic workloads, it was **1.44×** geometric mean and **1.46×** total-time.
+All 18 public-operator controls passed across both determinism settings, fixed QKV, packed QKV and mixed layouts, on upstream and the fixed ON and OFF builds. The dispatch guard requires packed K/V before reading the K/V offsets. Mixed layouts use the general backward path.
 
-Nondeterministic packed THD (129, 513, 2048) took **0.690 ms** versus **0.974 ms** on upstream (**1.412×**). Peak allocated memory including inputs was **157.03 MiB** versus **228.53 MiB**.
+The mixed-layout timing uses same-card A/B/B/A order with 41 samples per round. Each pair is upstream / fixed #109.
 
-Peak allocated memory decreased in 29 of 38 cases, matched upstream in 3, and increased in 6 by up to 4.21 MiB. Peak bytes matched the preceding run of this head in 38/38 cases.
+| Deterministic | Forward ms | Backward ms | Peak MiB |
+| --- | ---: | ---: | ---: |
+| true | 0.191 / 0.139 | 0.711 / 0.327 | 25.38 / 25.38 |
+| false | 0.173 / 0.135 | 0.371 / 0.290 | 25.37 / 25.37 |
 
-![Current FA3 HD256 backward performance on ZW-M890P](hd256-bwd.png)
+### Precision and determinism
+
+68 selected pytest checks passed with the optimization enabled. This includes the new mixed-layout test and the public backward schema. The disabled build passed 18 selected checks.
+
+All 38 original training cases passed sampled-row CPU FP32 comparisons for output, LSE and all three gradients. The largest relative L2 errors were 0.00127 for output, 1.15e-07 for LSE, 0.00426 for dQ, 0.00583 for dK and 0.00199 for dV.
+
+All 31/31 original eager bitwise checks passed, including all seven sliding-window cases. Their tensor digests matched 12b3ff0. The ON build also passed 17/17 focused FP32 checks and 3/3 deterministic CUDA Graph cases.
+
+In the ON build, 34 link-input objects were reused from 12b3ff0, including the HD256 and HD128 device objects. Only the C++ dispatch translation unit was rebuilt.
 
 ### Original 38 training configurations
 
-The forward portion of the same 38 training calls measured 1.007× geometric mean and 1.000× total-time versus upstream.
+All 38 cases use BF16 causal GQA with 16 query heads and two key-value heads. Device events record forward and backward within each training call in same-card A/B/B/A order. Peak allocated memory covers both phases and includes caller tensors. Geometric mean weights each case equally. Total-time divides the sum of upstream times by the sum of candidate times.
 
-| Workload | Deterministic | Backward ms (upstream / #109) | Speedup | Peak GiB (upstream / #109) | Forward ms (upstream / #109) |
+| Mode | Cases | Geometric mean speedup | Total-time speedup |
+| --- | ---: | ---: | ---: |
+| Forward control | 38 | 0.983× | 1.000× |
+| Deterministic backward | 19 | 9.193× | 9.908× |
+| Nondeterministic backward | 19 | 1.399× | 1.418× |
+
+Nondeterministic packed THD (129, 513, 2048) took 0.674 ms versus 0.937 ms on upstream (1.391×). Peak allocated including inputs was 157.03 MiB versus 228.53 MiB.
+
+Peak allocation decreased in 29 cases, matched upstream in 3, and increased in 6 by up to 4.21 MiB. Peak bytes matched 12b3ff0 in 38/38 cases. Deterministic fixed B=2 at 131,073 tokens per sequence used 11.428 GiB versus 20.557 GiB on upstream.
+
+![FA3 HD256 backward after the mixed-layout fix](hd256-bwd.png)
+
+| Workload | Deterministic | Forward ms (upstream / #109) | Backward ms (upstream / #109) | Backward speedup | Peak GiB (upstream / #109) |
 | --- | --- | ---: | ---: | ---: | ---: |
-| THD 32,768 | true | 1098.809 / 106.913 | 10.278× | 2.573 / 2.572 | 37.331 / 37.046 |
-| THD 32,768 | false | 120.700 / 86.499 | 1.395× | 2.573 / 1.758 | 37.201 / 37.130 |
-| THD 65,536 | true | 4134.554 / 406.801 | 10.164× | 5.141 / 5.140 | 148.979 / 149.943 |
-| THD 65,536 | false | 483.687 / 340.353 | 1.421× | 5.141 / 3.514 | 149.410 / 148.171 |
-| THD 98,304 | true | 9102.611 / 906.538 | 10.041× | 7.709 / 7.709 | 337.598 / 337.471 |
-| THD 98,304 | false | 1083.653 / 775.068 | 1.398× | 7.709 / 5.270 | 338.508 / 333.446 |
-| THD 98,554 | true | 9165.553 / 907.099 | 10.104× | 7.729 / 7.730 | 340.019 / 336.984 |
-| THD 98,554 | false | 1089.214 / 765.804 | 1.422× | 7.729 / 5.284 | 339.117 / 336.876 |
-| Fixed B=1 × 2,048 | true | 5.797 / 1.024 | 5.660× | 0.110 / 0.110 | 0.313 / 0.328 |
-| Fixed B=1 × 2,048 | false | 0.702 / 0.661 | 1.063× | 0.110 / 0.110 | 0.299 / 0.296 |
-| Fixed B=2 × 2,049 | true | 11.722 / 2.299 | 5.099× | 0.330 / 0.223 | 0.484 / 0.484 |
-| Fixed B=2 × 2,049 | false | 1.880 / 1.162 | 1.618× | 0.330 / 0.223 | 0.524 / 0.521 |
-| Fixed B=2 × 131,072 | true | 32558.954 / 3190.517 | 10.205× | 14.047 / 11.422 | 1241.816 / 1236.694 |
-| Fixed B=2 × 131,072 | false | 3818.180 / 2702.532 | 1.413× | 14.047 / 14.047 | 1242.401 / 1243.927 |
-| Fixed B=2 × 131,073 | true | 32602.571 / 3212.923 | 10.147× | 20.557 / 11.428 | 1241.319 / 1246.393 |
-| Fixed B=2 × 131,073 | false | 3832.004 / 2703.516 | 1.417× | 20.556 / 14.050 | 1234.039 / 1243.530 |
-| THD 129, 513, 2,048 | true | 9.211 / 1.158 | 7.952× | 0.223 / 0.153 | 0.339 / 0.300 |
-| THD 129, 513, 2,048 | false | 0.974 / 0.690 | 1.412× | 0.223 / 0.153 | 0.330 / 0.294 |
-| THD 32,768, 65,536, 32,769 | true | 6345.922 / 996.177 | 6.370× | 10.283 / 7.032 | 231.047 / 231.331 |
-| THD 32,768, 65,536, 32,769 | false | 725.511 / 513.922 | 1.412× | 10.283 / 7.031 | 229.683 / 230.200 |
-| THD 97,902 | true | 9058.845 / 895.353 | 10.118× | 7.683 / 7.682 | 333.819 / 333.627 |
-| THD 97,902 | false | 1075.428 / 755.959 | 1.423× | 7.683 / 5.251 | 335.146 / 335.277 |
-| THD 97,805 | true | 9040.489 / 897.677 | 10.071× | 7.674 / 7.677 | 334.749 / 334.396 |
-| THD 97,805 | false | 1072.913 / 754.915 | 1.421× | 7.674 / 5.247 | 333.664 / 332.254 |
-| THD 97,800 | true | 9026.503 / 897.893 | 10.053× | 7.674 / 7.677 | 334.534 / 331.586 |
-| THD 97,800 | false | 1073.522 / 755.040 | 1.422× | 7.674 / 5.246 | 332.198 / 335.464 |
-| THD 97,869 | true | 9037.469 / 898.454 | 10.059× | 7.682 / 7.681 | 334.868 / 335.104 |
-| THD 97,869 | false | 1767.054 / 755.837 | 2.338× | 7.682 / 5.250 | 335.978 / 335.284 |
-| THD 97,883 | true | 9037.311 / 899.819 | 10.043× | 7.683 / 7.681 | 334.043 / 335.189 |
-| THD 97,883 | false | 1075.864 / 755.804 | 1.423× | 7.682 / 5.251 | 335.285 / 332.705 |
-| THD 97,927 | true | 9054.730 / 897.081 | 10.094× | 7.688 / 7.689 | 335.529 / 332.713 |
-| THD 97,927 | false | 1076.458 / 756.939 | 1.422× | 7.688 / 5.256 | 332.578 / 336.693 |
-| THD 97,855 | true | 9027.847 / 898.136 | 10.052× | 7.677 / 7.678 | 334.752 / 334.302 |
-| THD 97,855 | false | 1074.073 / 754.896 | 1.423× | 7.677 / 5.248 | 334.690 / 333.221 |
-| THD 131,072 | true | 16065.971 / 1593.134 | 10.085× | 10.278 / 10.277 | 598.697 / 593.081 |
-| THD 131,072 | false | 1914.586 / 1351.350 | 1.417× | 10.278 / 7.026 | 595.516 / 602.157 |
-| THD 131,073 | true | 16083.431 / 1599.090 | 10.058× | 10.278 / 10.282 | 601.396 / 600.356 |
-| THD 131,073 | false | 1920.101 / 1351.830 | 1.420× | 10.278 / 7.027 | 604.310 / 604.293 |
+| THD 32,768 | true | 37.325 / 37.189 | 1094.631 / 107.015 | 10.229× | 2.573 / 2.572 |
+| THD 32,768 | false | 36.947 / 37.181 | 120.426 / 86.505 | 1.392× | 2.573 / 1.758 |
+| THD 65,536 | true | 148.929 / 149.686 | 4137.761 / 405.846 | 10.195× | 5.141 / 5.140 |
+| THD 65,536 | false | 148.956 / 150.627 | 483.818 / 340.459 | 1.421× | 5.141 / 3.514 |
+| THD 98,304 | true | 335.777 / 336.292 | 9085.046 / 902.911 | 10.062× | 7.709 / 7.709 |
+| THD 98,304 | false | 337.483 / 338.274 | 1083.885 / 761.757 | 1.423× | 7.709 / 5.270 |
+| THD 98,554 | true | 337.526 / 337.164 | 9141.551 / 909.294 | 10.053× | 7.729 / 7.730 |
+| THD 98,554 | false | 339.920 / 338.472 | 1089.655 / 765.869 | 1.423× | 7.729 / 5.284 |
+| Fixed B=1 × 2,048 | true | 0.285 / 0.418 | 5.806 / 1.072 | 5.415× | 0.110 / 0.110 |
+| Fixed B=1 × 2,048 | false | 0.263 / 0.297 | 0.661 / 0.677 | 0.977× | 0.110 / 0.110 |
+| Fixed B=2 × 2,049 | true | 0.453 / 0.479 | 11.750 / 1.890 | 6.217× | 0.330 / 0.223 |
+| Fixed B=2 × 2,049 | false | 0.496 / 0.517 | 1.840 / 1.126 | 1.635× | 0.330 / 0.223 |
+| Fixed B=2 × 131,072 | true | 1243.147 / 1243.745 | 32519.007 / 3201.811 | 10.156× | 14.047 / 11.422 |
+| Fixed B=2 × 131,072 | false | 1242.999 / 1232.408 | 3815.229 / 2701.769 | 1.412× | 14.047 / 14.047 |
+| Fixed B=2 × 131,073 | true | 1240.598 / 1248.330 | 32512.846 / 3207.596 | 10.136× | 20.557 / 11.428 |
+| Fixed B=2 × 131,073 | false | 1239.052 / 1243.000 | 3827.897 / 2703.590 | 1.416× | 20.556 / 14.050 |
+| THD 129, 513, 2,048 | true | 0.299 / 0.306 | 9.144 / 1.131 | 8.088× | 0.223 / 0.153 |
+| THD 129, 513, 2,048 | false | 0.295 / 0.298 | 0.937 / 0.674 | 1.391× | 0.223 / 0.153 |
+| THD 32,768, 65,536, 32,769 | true | 231.509 / 230.868 | 6357.645 / 996.553 | 6.380× | 10.283 / 7.032 |
+| THD 32,768, 65,536, 32,769 | false | 229.872 / 229.884 | 724.524 / 513.973 | 1.410× | 10.283 / 7.031 |
+| THD 97,902 | true | 335.371 / 336.350 | 9044.853 / 897.394 | 10.079× | 7.683 / 7.682 |
+| THD 97,902 | false | 335.042 / 337.373 | 1074.893 / 755.985 | 1.422× | 7.683 / 5.251 |
+| THD 97,805 | true | 334.231 / 333.898 | 9006.511 / 893.981 | 10.075× | 7.674 / 7.677 |
+| THD 97,805 | false | 335.016 / 335.954 | 1073.075 / 754.928 | 1.421× | 7.674 / 5.247 |
+| THD 97,800 | true | 331.632 / 335.103 | 9040.230 / 895.275 | 10.098× | 7.674 / 7.677 |
+| THD 97,800 | false | 333.348 / 335.965 | 1072.997 / 754.977 | 1.421× | 7.674 / 5.246 |
+| THD 97,869 | true | 332.094 / 331.626 | 9037.718 / 893.872 | 10.111× | 7.682 / 7.681 |
+| THD 97,869 | false | 335.046 / 337.030 | 1074.333 / 755.924 | 1.421× | 7.682 / 5.250 |
+| THD 97,883 | true | 335.706 / 336.413 | 9056.555 / 899.001 | 10.074× | 7.683 / 7.681 |
+| THD 97,883 | false | 334.688 / 334.942 | 1074.645 / 755.750 | 1.422× | 7.682 / 5.251 |
+| THD 97,927 | true | 331.871 / 335.417 | 9052.239 / 900.520 | 10.052× | 7.688 / 7.689 |
+| THD 97,927 | false | 335.836 / 336.766 | 1075.562 / 756.916 | 1.421× | 7.688 / 5.256 |
+| THD 97,855 | true | 335.060 / 333.605 | 9046.510 / 897.238 | 10.083× | 7.677 / 7.678 |
+| THD 97,855 | false | 334.981 / 335.005 | 1072.682 / 754.913 | 1.421× | 7.677 / 5.248 |
+| THD 131,072 | true | 600.758 / 595.335 | 16035.613 / 1598.037 | 10.035× | 10.278 / 10.277 |
+| THD 131,072 | false | 601.532 / 596.896 | 1918.644 / 1351.018 | 1.420× | 10.278 / 7.026 |
+| THD 131,073 | true | 601.235 / 596.672 | 16090.598 / 1595.751 | 10.083× | 10.278 / 10.282 |
+| THD 131,073 | false | 602.874 / 600.412 | 1918.807 / 1351.670 | 1.420× | 10.278 / 7.027 |
+
+### Short-sequence timing follow-up
+
+The original 38 cases include a lowest forward speedup of 0.682× for Fixed B=1 × 2,048 in deterministic mode. Five cases below 0.98× in either phase were retimed on one card with at least 31 samples per round in upstream / pre-fix / fixed / fixed / pre-fix / upstream order. The lowest retest ratios versus 12b3ff0 were 0.914× forward and 0.962× backward.
+
+| Workload | Deterministic | Forward ms (upstream / pre-fix / fixed) | Backward ms (upstream / pre-fix / fixed) |
+| --- | --- | ---: | ---: |
+| Fixed B=1 × 2,048 | true | 0.297 / 0.260 / 0.281 | 5.773 / 0.942 / 0.979 |
+| Fixed B=1 × 2,048 | false | 0.289 / 0.256 / 0.280 | 0.706 / 0.612 / 0.637 |
+| Fixed B=2 × 2,049 | true | 0.474 / 0.450 / 0.477 | 11.659 / 1.888 / 1.892 |
+| Fixed B=2 × 2,049 | false | 0.475 / 0.445 / 0.467 | 1.838 / 1.127 / 1.127 |
+| THD 129, 513, 2,048 | true | 0.331 / 0.300 / 0.313 | 9.180 / 1.146 / 1.184 |
+
+The direct fixed / pre-fix / pre-fix / fixed retest used at least 61 samples per round. Ratios versus 12b3ff0 ranged from 0.942× to 0.982× for forward and 0.973× to 1.001× for backward.
+
+For deterministic fixed B=1 × 2,048, Asys recorded median main forward kernel time of 173.07 µs before the fix and 172.59 µs after it. The main backward kernel took 794.16 and 790.94 µs, respectively.
+
+## OpenOPForge and ablation evidence at 12b3ff0
 
 ### OpenOPForge replay
 
@@ -78,18 +119,6 @@ All 11 cases below 0.98× in the first replay were retimed on one card in A/B/B/
 | --- | ---: | ---: | ---: |
 | fwd | 7 | 0 | 0.9852× |
 | bwd | 4 | 0 | 0.9838× |
-
-### Precision, determinism and HD128
-
-- #109 with the opt-in enabled passed 67 pytest checks, 17/17 focused CPU FP32 references, 31/31 eager bitwise repeats and 3/3 deterministic CUDA Graph cases. The 31 repeated cases cover 19 full-window training, seven sliding-window and five dispatch and boundary cases. Their output and gradient digests matched the previous run of this head.
-- #108 and #109 enabled together passed 71 pytest checks, 17/17 focused CPU FP32 references, 31/31 eager bitwise repeats and 3/3 deterministic CUDA Graph cases.
-- With the backward opt-in disabled, 18 pytest checks passed and 49 opt-in cases were skipped.
-- All 38 training cases passed the CPU FP32 comparison for output, LSE and all three gradients. This sweep uses sampled query and key rows. Maximum relative L2 across the 38 cases was 0.00127 for output, 1.15e-07 for LSE, 0.00426 for dQ, 0.00583 for dK and 0.00199 for dV.
-- The nondeterministic packed path passed three CUDA Graph replays with varying device-side offsets, including a zero-length packed member. The worst gradient relative L2 against the eager results was 1.68e-05.
-
-All 16 audited HD128 BF16/FP16 forward and backward objects matched upstream SASS and resource records. In 16 runtime cases, the 64 tensors that repeated bitwise on upstream also matched upstream bitwise in #109 and in the combined build. Peak allocated bytes matched upstream in 16/16. The same two HD128 sliding-window MQA softcap cases (BF16 and FP16) showed dK/dV repeat differences on upstream, #109 and the combined build.
-
-All 17 selected translation-unit builds passed, including native dual-architecture, trimmed, Holmes and HLLM raw-address configurations. Runtime tests used ZW-M890P with QSA disabled.
 
 ### Short packed profiling
 
