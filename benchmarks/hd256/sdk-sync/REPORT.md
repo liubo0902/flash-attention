@@ -81,15 +81,15 @@ All 11 cases below 0.98× in the first replay were retimed on one card in A/B/B/
 
 ### Precision, determinism and HD128
 
-- #109 with the opt-in enabled passed 67 passed pytest checks, 17/17 focused CPU FP32 references, 31/31 eager bitwise repeats and 3/3 deterministic CUDA Graph cases. The 31 repeated cases cover 19 full-window training, seven sliding-window and five dispatch and boundary cases. Their output and gradient digests matched the previous run of this head.
-- #108 and #109 enabled together passed 71 passed pytest checks, 17/17 focused CPU FP32 references, 31/31 eager bitwise repeats and 3/3 deterministic CUDA Graph cases.
-- With the backward opt-in disabled, 18 passed and 49 skipped pytest cases.
+- #109 with the opt-in enabled passed 67 pytest checks, 17/17 focused CPU FP32 references, 31/31 eager bitwise repeats and 3/3 deterministic CUDA Graph cases. The 31 repeated cases cover 19 full-window training, seven sliding-window and five dispatch and boundary cases. Their output and gradient digests matched the previous run of this head.
+- #108 and #109 enabled together passed 71 pytest checks, 17/17 focused CPU FP32 references, 31/31 eager bitwise repeats and 3/3 deterministic CUDA Graph cases.
+- With the backward opt-in disabled, 18 pytest checks passed and 49 opt-in cases were skipped.
 - All 38 training cases passed the CPU FP32 comparison for output, LSE and all three gradients. This sweep uses sampled query and key rows. Maximum relative L2 across the 38 cases was 0.00127 for output, 1.15e-07 for LSE, 0.00426 for dQ, 0.00583 for dK and 0.00199 for dV.
 - The nondeterministic packed path passed three CUDA Graph replays with varying device-side offsets, including a zero-length packed member. The worst gradient relative L2 against the eager results was 1.68e-05.
 
 All 16 audited HD128 BF16/FP16 forward and backward objects matched upstream SASS and resource records. In 16 runtime cases, the 64 tensors that repeated bitwise on upstream also matched upstream bitwise in #109 and in the combined build. Peak allocated bytes matched upstream in 16/16. The same two HD128 sliding-window MQA softcap cases (BF16 and FP16) showed dK/dV repeat differences on upstream, #109 and the combined build.
 
-All 17/17 selected translation-unit builds passed, including native dual-architecture, trimmed, Holmes and HLLM raw-address configurations. Runtime tests used ZW-M890P with QSA disabled.
+All 17 selected translation-unit builds passed, including native dual-architecture, trimmed, Holmes and HLLM raw-address configurations. Runtime tests used ZW-M890P with QSA disabled.
 
 ### Short packed profiling
 
