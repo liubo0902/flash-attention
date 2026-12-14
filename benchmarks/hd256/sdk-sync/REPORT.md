@@ -159,80 +159,100 @@ The shortest default-build control, Fixed B=1 × 2,048, measured 0.979× with th
 
 ## Forward #108
 
-This section records the separate published #108 run at d76543d382f74b3b7dcacb5525bdd606868f4dee.
+[PR #108](https://github.com/t-head/flash-attention-for-sail/pull/108) at [c0466a4](https://github.com/liubo0902/flash-attention/commit/c0466a4b5a21ebf63bbda66035e342cddb691016) improves all 38 original forward cases and preserves the measured forward peak in every case.
 
-- Deterministic 1.35× geometric mean and 1.40× total-time across 19 cases. Nondeterministic 1.35× geometric mean and 1.40× total-time across 19 cases.
-- Eager deterministic bitwise repeats 19/19.
-- The full OFF and ON builds each passed 21 selected tests. The ON build passed 3/3 CUDA Graph replays and 6/6 CPU FP32 reference cases, with sampled rows for long sequences.
+![PR 108 forward performance and skewed batches](hd256-fwd.png)
 
-| OpenOPForge workload | Phase | Matched | Geometric mean | Total-time |
-| --- | --- | ---: | ---: | ---: |
-| Training | fwd | 180/180 | 1.001× | 1.001× |
-| Diffusers (HD128) | fwd | 264/264 | 0.999× | 1.000× |
-| Paged prefill | fwd | 26/26 | 1.001× | 1.002× |
-| Mixed prefill/decode | fwd | 42/42 | 1.000× | 0.999× |
-| Paged decode | fwd | 72/72 | 0.997× | 1.000× |
+### Training matrix
 
-| Workload | Deterministic | Forward ms (upstream / opt-in) | Speedup | Peak GiB (upstream / opt-in) |
-| --- | --- | ---: | ---: | ---: |
-| THD 32,768 | true | 37.874 / 27.782 | 1.36× | 0.814 / 0.814 |
-| THD 32,768 | false | 37.777 / 27.695 | 1.36× | 0.814 / 0.814 |
-| THD 65,536 | true | 149.527 / 108.788 | 1.37× | 1.629 / 1.629 |
-| THD 65,536 | false | 150.549 / 108.789 | 1.38× | 1.629 / 1.629 |
-| THD 98,304 | true | 339.117 / 245.557 | 1.38× | 2.443 / 2.443 |
-| THD 98,304 | false | 339.280 / 243.248 | 1.39× | 2.443 / 2.443 |
-| THD 98,554 | true | 341.725 / 245.334 | 1.39× | 2.450 / 2.450 |
-| THD 98,554 | false | 340.751 / 245.574 | 1.39× | 2.450 / 2.450 |
-| Fixed B=1 × 2,048 | true | 0.244 / 0.205 | 1.19× | 0.051 / 0.051 |
-| Fixed B=1 × 2,048 | false | 0.234 / 0.206 | 1.14× | 0.051 / 0.051 |
-| Fixed B=2 × 2,049 | true | 0.413 / 0.353 | 1.17× | 0.102 / 0.102 |
-| Fixed B=2 × 2,049 | false | 0.433 / 0.357 | 1.21× | 0.102 / 0.102 |
-| Fixed B=2 × 131,072 | true | 1244.549 / 873.262 | 1.43× | 6.516 / 6.516 |
-| Fixed B=2 × 131,072 | false | 1246.699 / 872.613 | 1.43× | 6.516 / 6.516 |
-| Fixed B=2 × 131,073 | true | 1247.894 / 870.520 | 1.43× | 6.516 / 6.516 |
-| Fixed B=2 × 131,073 | false | 1249.174 / 871.837 | 1.43× | 6.516 / 6.516 |
-| THD 129, 513, 2,048 | true | 0.274 / 0.240 | 1.14× | 0.069 / 0.069 |
-| THD 129, 513, 2,048 | false | 0.264 / 0.246 | 1.07× | 0.069 / 0.069 |
-| THD 32,768, 65,536, 32,769 | true | 231.918 / 163.096 | 1.42× | 3.258 / 3.258 |
-| THD 32,768, 65,536, 32,769 | false | 233.838 / 163.115 | 1.43× | 3.258 / 3.258 |
-| THD 97,902 | true | 335.964 / 243.269 | 1.38× | 2.434 / 2.434 |
-| THD 97,902 | false | 335.830 / 243.059 | 1.38× | 2.434 / 2.434 |
-| THD 97,805 | true | 332.659 / 242.425 | 1.37× | 2.432 / 2.432 |
-| THD 97,805 | false | 334.957 / 242.941 | 1.38× | 2.432 / 2.432 |
-| THD 97,800 | true | 335.095 / 242.470 | 1.38× | 2.432 / 2.432 |
-| THD 97,800 | false | 335.435 / 243.041 | 1.38× | 2.432 / 2.432 |
-| THD 97,869 | true | 336.076 / 244.175 | 1.38× | 2.433 / 2.433 |
-| THD 97,869 | false | 332.807 / 241.841 | 1.38× | 2.433 / 2.433 |
-| THD 97,883 | true | 335.972 / 244.941 | 1.37× | 2.434 / 2.434 |
-| THD 97,883 | false | 335.781 / 244.810 | 1.37× | 2.434 / 2.434 |
-| THD 97,927 | true | 336.058 / 244.057 | 1.38× | 2.437 / 2.437 |
-| THD 97,927 | false | 336.540 / 244.438 | 1.38× | 2.437 / 2.437 |
-| THD 97,855 | true | 332.789 / 243.056 | 1.37× | 2.433 / 2.433 |
-| THD 97,855 | false | 334.510 / 242.801 | 1.38× | 2.433 / 2.433 |
-| THD 131,072 | true | 601.896 / 437.847 | 1.37× | 3.258 / 3.258 |
-| THD 131,072 | false | 597.669 / 439.519 | 1.36× | 3.258 / 3.258 |
-| THD 131,073 | true | 603.745 / 436.036 | 1.38× | 3.258 / 3.258 |
-| THD 131,073 | false | 604.180 / 436.370 | 1.38× | 3.258 / 3.258 |
+The control is a clean FA3 build of `t-head/flash-attention-for-sail` at `v2.8.2@f0b5ad8`. The opt-in build uses `c0466a4` with `FLASH_ATTENTION_ENABLE_D256_TRAINING_FWD=TRUE`. Both used Actlize `6f21eb9`, the same SDK and a single ZW-M890P per measurement. The HD256 backward optimization was disabled. Both builds included HD128 and HD256 in BF16 and FP16.
 
-### Forward scheduling ablation
+The training matrix uses BF16, causal attention, 16 Q heads, 2 KV heads, head dimension 256, scale 0.0625 and one split. Timings are the median of two same-device passes in reverse order, using device events. The geometric mean weights each case equally. The total time ratio divides the sum of upstream medians by the sum of opt-in medians. Peak allocated memory includes the inputs.
 
-| Forward workload | Early Q/K only / late Q/K (ms) | Speedup | Peak GiB | Effective TFLOPS |
+| Forward cases | Faster | Geometric mean | Total time ratio | Peak allocated unchanged |
 | --- | ---: | ---: | ---: | ---: |
-| THD 32,768 | 28.113 / 27.465 | 1.024× | 0.814 / 0.814 | 312.89 / 320.28 |
-| THD 65,536 | 111.207 / 108.700 | 1.023× | 1.629 / 1.629 | 316.39 / 323.69 |
-| THD 98,304 | 249.364 / 243.622 | 1.024× | 2.443 / 2.443 | 317.47 / 324.95 |
-| Fixed B=2 × 131,073 | 884.178 / 864.603 | 1.023× | 6.516 / 6.516 | 318.35 / 325.56 |
+| Deterministic | 19/19 | 1.331× | 1.395× | 19/19 |
+| Non-deterministic | 19/19 | 1.332× | 1.398× | 19/19 |
+| All | 38/38 | 1.331× | 1.396× | 38/38 |
 
-The inspected four-team forward kernels use 256 vector registers, 256 scalar registers and zero stack bytes in both builds. The early-only build emits three variants and the build with both schedules emits six.
+| Workload | Deterministic | Upstream ms | Opt-in ms | Speedup | Peak GiB (upstream / opt-in) |
+| --- | :---: | ---: | ---: | ---: | ---: |
+| THD 32,768 | true | 37.654 | 27.719 | 1.358× | 0.814 / 0.814 |
+| THD 32,768 | false | 37.274 | 27.725 | 1.344× | 0.814 / 0.814 |
+| THD 65,536 | true | 150.862 | 108.460 | 1.391× | 1.629 / 1.629 |
+| THD 65,536 | false | 150.360 | 108.367 | 1.388× | 1.629 / 1.629 |
+| THD 98,304 | true | 339.415 | 245.262 | 1.384× | 2.443 / 2.443 |
+| THD 98,304 | false | 339.754 | 244.886 | 1.387× | 2.443 / 2.443 |
+| THD 98,554 | true | 339.944 | 246.852 | 1.377× | 2.450 / 2.450 |
+| THD 98,554 | false | 339.620 | 245.802 | 1.382× | 2.450 / 2.450 |
+| Fixed B=1 × 2,048 | true | 0.230 | 0.228 | 1.010× | 0.051 / 0.051 |
+| Fixed B=1 × 2,048 | false | 0.230 | 0.220 | 1.045× | 0.051 / 0.051 |
+| Fixed B=2 × 2,049 | true | 0.418 | 0.375 | 1.115× | 0.102 / 0.102 |
+| Fixed B=2 × 2,049 | false | 0.418 | 0.380 | 1.101× | 0.102 / 0.102 |
+| Fixed B=2 × 131,072 | true | 1245.763 | 872.859 | 1.427× | 6.516 / 6.516 |
+| Fixed B=2 × 131,072 | false | 1246.670 | 870.015 | 1.433× | 6.516 / 6.516 |
+| Fixed B=2 × 131,073 | true | 1239.092 | 871.354 | 1.422× | 6.516 / 6.516 |
+| Fixed B=2 × 131,073 | false | 1248.657 | 874.414 | 1.428× | 6.516 / 6.516 |
+| THD 129 + 513 + 2,048 | true | 0.253 | 0.230 | 1.099× | 0.069 / 0.069 |
+| THD 129 + 513 + 2,048 | false | 0.250 | 0.231 | 1.084× | 0.069 / 0.069 |
+| THD 32,768 + 65,536 + 32,769 | true | 232.529 | 163.156 | 1.425× | 3.258 / 3.258 |
+| THD 32,768 + 65,536 + 32,769 | false | 232.287 | 163.093 | 1.424× | 3.258 / 3.258 |
+| THD 97,902 | true | 336.396 | 245.891 | 1.368× | 2.434 / 2.434 |
+| THD 97,902 | false | 336.828 | 244.114 | 1.380× | 2.434 / 2.434 |
+| THD 97,805 | true | 335.564 | 244.275 | 1.374× | 2.432 / 2.432 |
+| THD 97,805 | false | 336.026 | 245.539 | 1.369× | 2.432 / 2.432 |
+| THD 97,800 | true | 333.171 | 242.086 | 1.376× | 2.432 / 2.432 |
+| THD 97,800 | false | 332.678 | 240.974 | 1.381× | 2.432 / 2.432 |
+| THD 97,869 | true | 333.106 | 244.207 | 1.364× | 2.433 / 2.433 |
+| THD 97,869 | false | 336.926 | 242.612 | 1.389× | 2.433 / 2.433 |
+| THD 97,883 | true | 332.959 | 241.497 | 1.379× | 2.434 / 2.434 |
+| THD 97,883 | false | 336.854 | 245.463 | 1.372× | 2.434 / 2.434 |
+| THD 97,927 | true | 337.276 | 245.876 | 1.372× | 2.437 / 2.437 |
+| THD 97,927 | false | 336.326 | 243.072 | 1.384× | 2.437 / 2.437 |
+| THD 97,855 | true | 336.197 | 243.226 | 1.382× | 2.433 / 2.433 |
+| THD 97,855 | false | 333.853 | 242.483 | 1.377× | 2.433 / 2.433 |
+| THD 131,072 | true | 602.372 | 438.158 | 1.375× | 3.258 / 3.258 |
+| THD 131,072 | false | 598.738 | 438.967 | 1.364× | 3.258 / 3.258 |
+| THD 131,073 | true | 605.171 | 435.113 | 1.391× | 3.258 / 3.258 |
+| THD 131,073 | false | 604.047 | 435.873 | 1.386× | 3.258 / 3.258 |
 
-### Forward default-build timing
+### Short queries and skewed packed batches
 
-| Phase | Workload | Upstream / OFF / ON (ms) | OFF speedup |
-| --- | --- | ---: | ---: |
-| fwd | thd gqa 32768 | 37.482 / 37.424 / 27.805 | 1.002× |
-| fwd | thd gqa 98304 | 340.840 / 339.339 / 243.214 | 1.004× |
-| fwd | fixed b1 2048 | 0.249 / 0.238 / 0.220 | 1.047× |
-| fwd | fixed b2 131073 | 1250.571 / 1248.280 / 864.900 | 1.002× |
-| fwd | thd packed total 131073 | 232.491 / 233.345 / 163.177 | 0.996× |
+The dispatch uses batch size, maximum lengths and total row counts already available to the host. When short queries leave most of a tile unused, automatic PackGQA can use the existing persistent schedule. The four-team kernel remains useful if the longest segment supplies enough complete tiles and the remaining segments average 32–64 rows. No device-to-host read of cumulative lengths is needed.
 
-The earlier forward tail retest covered 27 OpenOPForge cases. Two measured below 0.98× after retesting, a mixed prefill/decode case at 0.9718× and a paged decode case at 0.9768×.
+The table reports CUDA Graph forward time in microseconds. The upstream and opt-in columns come from the new builds. The earlier PR column uses the same-device measurements at `4c803e2`. Each build ran two passes of 25 samples per case. The five cases average 1.090× versus upstream and 0.999× versus the earlier PR. The time saved applies to forward only.
+
+| Packed THD segments | Upstream (µs) | Earlier PR (µs) | This revision (µs) | vs upstream |
+| --- | ---: | ---: | ---: | ---: |
+| 63 × 64 + 1,536 | 190.28 | 176.08 | 175.93 | 1.082× |
+| 63 × 32 + 2,048 | 225.05 | 206.62 | 206.80 | 1.088× |
+| 63 × 64 + 2,048 | 255.82 | 231.56 | 232.35 | 1.101× |
+| 255 × 32 + 4,096 | 792.46 | 731.64 | 731.38 | 1.084× |
+| 255 × 64 + 4,096 | 912.02 | 833.19 | 832.98 | 1.095× |
+
+In a three-pass sweep over 216 single-long-segment configurations, the count below 0.95× relative to `4c803e2` went from five in the intermediate dispatch to zero. The minimum was 0.955×. On the two-pass Graph comparison, 28 fixed and variable-length short-query cases averaged 1.947× versus `4c803e2`. Six batches with 127 or 255 three-token segments and a long segment averaged 1.415×.
+
+### Validation and scope
+
+- The upstream and opt-in builds each passed 51 selected tests. The selection includes the HD128 backward sequence-length coverage from upstream.
+- On all 38 training cases, the maximum relative L2 error against sampled FP32 reference rows was 0.001373 for output and 1.19e-7 for log-sum-exp (LSE). All 19 deterministic forward cases repeated bitwise. The 38 output and LSE hashes match the pre-merge candidate tested on `6c0088f`.
+- All 70 full CPU FP32 cases passed for output, LSE and dQ/dK/dV, including the 28 short-query cases and the five skewed batches in both long-segment orders. All 70 also repeated bitwise. For each of the five skewed batches, three inputs repeated 16 times each with bitwise-identical output, LSE and gradients that matched the earlier PR at `4c803e2`.
+
+The 216-case packed sweep is a fixed set. The dispatch cannot distinguish distributions with identical host metadata. In a separate pre-merge stress sweep, two synthetic batches with several short spikes were 5–7% slower than the intermediate dispatch while matching `4c803e2`. Of 840 stress cases, 232 were below 0.95× versus `4c803e2` on unchanged routes.
+
+This PR leaves backward kernels unchanged. Determinism results for the target cases do not cover every backward layout. Earlier broad testing reproduced backward differences for local windows and mixed layouts, including dK/dV accuracy failures with B=2 packed Q and fixed K/V. A separate sliding-window probe on the merged revision still showed dQ bit differences. The measured speedups are specific to ZW-M890P.
+
+### OpenOPForge
+
+OpenOPForge `36b62b3` replayed the same 16 list shards on both builds with ASys. The training list does not include the target 16/2 head ratio. The totals below use all first-pass results, including the slowest cases.
+
+| OpenOPForge forward workload | Cases | Geometric mean | Total time ratio |
+| --- | ---: | ---: | ---: |
+| Training | 180 | 0.998× | 0.999× |
+| HD128 Diffusers | 264 | 0.999× | 1.000× |
+| Paged prefill | 26 | 0.999× | 0.998× |
+| Mixed prefill/decode | 42 | 1.005× | 1.002× |
+| Paged decode | 72 | 1.000× | 1.002× |
+| All | 584 | 0.999× | 1.000× |
+
+[Earlier forward ablation, default-build timings and watchlist rechecks](https://github.com/liubo0902/flash-attention/blob/cb715bb0fc358d0edce5ed89ac50fc2eb09ae670/benchmarks/hd256/sdk-sync/REPORT.md#forward-108)
