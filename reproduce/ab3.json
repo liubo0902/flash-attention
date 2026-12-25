@@ -1,0 +1,1328 @@
+[
+ {
+  "id": "reverse",
+  "case": "mha4k",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "reverse",
+  "case": "gqa2k",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "reverse",
+  "case": "gqa4k",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "reverse",
+  "case": "gqa8k",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "reverse",
+  "case": "pack4",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "reverse",
+  "case": "pack5",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "wait",
+  "case": "mha4k",
+  "modes": [
+   "finalbase",
+   "early/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "wait",
+  "case": "gqa2k",
+  "modes": [
+   "finalbase",
+   "early/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "wait",
+  "case": "gqa4k",
+  "modes": [
+   "finalbase",
+   "early/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "wait",
+  "case": "pack1",
+  "modes": [
+   "finalbase",
+   "early/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "wait",
+  "case": "pack2",
+  "modes": [
+   "finalbase",
+   "early/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "wait",
+  "case": "pack4",
+  "modes": [
+   "finalbase",
+   "early/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "wait",
+  "case": "r640_384",
+  "modes": [
+   "finalbase",
+   "early/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "batch",
+  "case": "mha8k",
+  "modes": [
+   "finalbase",
+   "each/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "batch",
+  "case": "mha8kb",
+  "modes": [
+   "finalbase",
+   "each/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "batch",
+  "case": "mha16k",
+  "modes": [
+   "finalbase",
+   "each/ordered",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "f2",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "f5",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r640_384",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r640_448",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r640_512",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r640_576",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r896_640",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r896_704",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r896_768",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r896_832",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r1024_768",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r1024_832",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r2560_2496",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "stripe",
+  "case": "r2560_2497",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "raw",
+  "case": "raw1",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "raw",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "raw",
+  "case": "raw2",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "raw",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "raw",
+  "case": "raw3",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "raw",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "raw",
+  "case": "f4",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "raw",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "f2",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "f3",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "f4",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "gqa2k",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "gqa2kb",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "r2560_2496",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "training-03-15",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "epilogue",
+  "case": "training-04-3",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "fused",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "kv_post",
+  "case": "r640_384",
+  "modes": [
+   "finalbase",
+   "separate",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "kv_post",
+  "case": "r896_640",
+  "modes": [
+   "finalbase",
+   "separate",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "kv_post",
+  "case": "r1024_768",
+  "modes": [
+   "finalbase",
+   "separate",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "kv_post",
+  "case": "f2",
+  "modes": [
+   "finalbase",
+   "separate",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "kv_post",
+  "case": "f4",
+  "modes": [
+   "finalbase",
+   "separate",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "kv_post",
+  "case": "gqa2k",
+  "modes": [
+   "finalbase",
+   "separate",
+   "ordered",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "fixed_order",
+  "case": "gqa4k",
+  "modes": [
+   "finalbase",
+   "lookup/flat",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "fixed_order",
+  "case": "gqa8k",
+  "modes": [
+   "finalbase",
+   "lookup/flat",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "fixed_order",
+  "case": "training-02-3",
+  "modes": [
+   "finalbase",
+   "lookup/flat",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "fixed_order",
+  "case": "training-02-4",
+  "modes": [
+   "finalbase",
+   "lookup/flat",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "fixed_order",
+  "case": "training-05-15",
+  "modes": [
+   "finalbase",
+   "lookup/flat",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "fixed_order",
+  "case": "training-05-18",
+  "modes": [
+   "finalbase",
+   "lookup/flat",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "fixed_order",
+  "case": "training-05-21",
+  "modes": [
+   "finalbase",
+   "lookup/flat",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "compact",
+  "case": "pack1",
+  "modes": [
+   "finalbase",
+   "lookup/rectcmp",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "compact",
+  "case": "pack2",
+  "modes": [
+   "finalbase",
+   "lookup/rectcmp",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "compact",
+  "case": "pack3",
+  "modes": [
+   "finalbase",
+   "lookup/rectcmp",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "compact",
+  "case": "pack6",
+  "modes": [
+   "finalbase",
+   "lookup/rectcmp",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "compact",
+  "case": "pack7",
+  "modes": [
+   "finalbase",
+   "lookup/rectcmp",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "compact",
+  "case": "pack9",
+  "modes": [
+   "finalbase",
+   "lookup/rectcmp",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack1",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack2",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack3",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack4",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack5",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack6",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack7",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack8",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack9",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_order",
+  "case": "pack10",
+  "modes": [
+   "finalbase",
+   "lookup/packplain",
+   "lookup/auto",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_io",
+  "case": "pack1",
+  "modes": [
+   "finalbase",
+   "packio",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_io",
+  "case": "pack2",
+  "modes": [
+   "finalbase",
+   "packio",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_io",
+  "case": "pack3",
+  "modes": [
+   "finalbase",
+   "packio",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_io",
+  "case": "pack4",
+  "modes": [
+   "finalbase",
+   "packio",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_io",
+  "case": "pack6",
+  "modes": [
+   "finalbase",
+   "packio",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_io",
+  "case": "pack7",
+  "modes": [
+   "finalbase",
+   "packio",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "packed_io",
+  "case": "pack9",
+  "modes": [
+   "finalbase",
+   "packio",
+   "reverse",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 3,
+  "cards": [
+   0,
+   1,
+   2
+  ]
+ }
+]

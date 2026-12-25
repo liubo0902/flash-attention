@@ -1,0 +1,620 @@
+ROW mha4k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha4k reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=1 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa4k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa4k reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa8k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa8k reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=8 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack4 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack4 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=0
+ROW pack5 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack5 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=8 n=8 m=16 workers=39
+GRID keyfirst=1 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha4k early/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha4k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k early/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa4k early/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa4k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack1 early/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack1 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack2 early/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack2 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack4 early/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack4 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_384 early/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_384 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha8k each/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha8k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha8kb each/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha8kb ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha16k each/ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=128 m=256 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=1 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW mha16k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=128 m=256 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=1 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f2 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f2 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=44 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f5 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=10 m=19 workers=39
+GRID keyfirst=1 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f5 stripe
+PLAN mode=stripe rev=0 stripe=2 slots=2 fuse=0 group=2 n=10 m=19 workers=39
+GRID keyfirst=1 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_384 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_384 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=18 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_448 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_448 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=19 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_512 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_512 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=20 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_576 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_576 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=20 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_640 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_640 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=40 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_704 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_704 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=41 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_768 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_768 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=42 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_832 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_832 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=42 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r1024_768 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=5 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r1024_768 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=54 fuse=0 group=5 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r1024_832 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=5 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r1024_832 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=55 fuse=0 group=5 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r2560_2496 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=20 m=40 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r2560_2496 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=380 fuse=0 group=2 n=20 m=40 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r2560_2497 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=20 m=40 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r2560_2497 stripe
+PLAN mode=stripe rev=0 stripe=0 slots=380 fuse=0 group=2 n=20 m=40 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW raw1 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=10 m=19 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW raw1 raw
+PLAN mode=raw rev=0 stripe=-1 slots=16 fuse=0 group=1 n=10 m=19 workers=39
+POST joint=0 compactq=0
+ROW raw2 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=1 n=11 m=21 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW raw2 raw
+PLAN mode=raw rev=0 stripe=-1 slots=26 fuse=0 group=1 n=11 m=21 workers=39
+POST joint=0 compactq=0
+ROW raw3 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW raw3 raw
+PLAN mode=raw rev=0 stripe=-1 slots=12 fuse=0 group=2 n=8 m=16 workers=39
+POST joint=0 compactq=0
+ROW f4 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f4 raw
+PLAN mode=raw rev=0 stripe=-1 slots=12 fuse=0 group=2 n=8 m=16 workers=39
+POST joint=0 compactq=0
+ROW f2 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f2 fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f3 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=3 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f3 fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=3 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f4 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f4 fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2kb ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2kb fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r2560_2496 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=20 m=40 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r2560_2496 fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=2 n=20 m=40 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-03-15 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-03-15 fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=2 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-04-3 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-04-3 fused
+PLAN mode=fused rev=0 stripe=0 slots=0 fuse=1 group=2 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_384 separate
+PLAN mode=separate rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r640_384 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=8 n=5 m=10 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_640 separate
+PLAN mode=separate rev=0 stripe=0 slots=0 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r896_640 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=6 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r1024_768 separate
+PLAN mode=separate rev=0 stripe=0 slots=0 fuse=0 group=5 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW r1024_768 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=5 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f2 separate
+PLAN mode=separate rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f2 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f4 separate
+PLAN mode=separate rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW f4 ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=2 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k separate
+PLAN mode=separate rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa2k ordered
+PLAN mode=ordered rev=0 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa4k lookup/flat
+PLAN mode=flat rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa4k lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=1 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa8k lookup/flat
+PLAN mode=flat rev=1 stripe=0 slots=0 fuse=0 group=8 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW gqa8k lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=8 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=1 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-02-3 lookup/flat
+PLAN mode=flat rev=1 stripe=0 slots=0 fuse=0 group=4 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-02-3 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=4 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=1 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-02-4 lookup/flat
+PLAN mode=flat rev=1 stripe=0 slots=0 fuse=0 group=4 n=128 m=256 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-02-4 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=4 n=128 m=256 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=1 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-05-15 lookup/flat
+PLAN mode=flat rev=0 stripe=0 slots=0 fuse=1 group=2 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-05-15 lookup/auto
+PLAN mode=auto rev=0 stripe=0 slots=0 fuse=1 group=2 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=1 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-05-18 lookup/flat
+PLAN mode=flat rev=0 stripe=0 slots=0 fuse=1 group=2 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-05-18 lookup/auto
+PLAN mode=auto rev=0 stripe=0 slots=0 fuse=1 group=2 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=1 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-05-21 lookup/flat
+PLAN mode=flat rev=0 stripe=0 slots=0 fuse=1 group=2 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW training-05-21 lookup/auto
+PLAN mode=auto rev=0 stripe=0 slots=0 fuse=1 group=2 n=64 m=128 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=1 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack1 lookup/rectcmp
+PLAN mode=rectcmp rev=1 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=1
+ROW pack1 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=10 pgroup=1
+POST joint=1 compactq=1
+ROW pack2 lookup/rectcmp
+PLAN mode=rectcmp rev=1 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=1
+ROW pack2 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=47 pgroup=1
+POST joint=1 compactq=1
+ROW pack3 lookup/rectcmp
+PLAN mode=rectcmp rev=1 stripe=0 slots=0 fuse=0 group=6 n=33 m=65 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=1
+ROW pack3 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=6 n=33 m=65 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=94 pgroup=1
+POST joint=1 compactq=1
+ROW pack6 lookup/rectcmp
+PLAN mode=rectcmp rev=1 stripe=0 slots=0 fuse=0 group=4 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=4
+POST joint=1 compactq=1
+ROW pack6 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=4 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=12 pgroup=4
+POST joint=1 compactq=1
+ROW pack7 lookup/rectcmp
+PLAN mode=rectcmp rev=1 stripe=0 slots=0 fuse=0 group=3 n=4 m=8 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=3
+POST joint=1 compactq=1
+ROW pack7 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=3 n=4 m=8 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=16 pgroup=3
+POST joint=1 compactq=1
+ROW pack9 lookup/rectcmp
+PLAN mode=rectcmp rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=1
+ROW pack9 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=56 pgroup=1
+POST joint=1 compactq=1
+ROW pack1 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=10 pgroup=1
+POST joint=1 compactq=1
+ROW pack1 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=10 pgroup=1
+POST joint=1 compactq=1
+ROW pack2 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=47 pgroup=1
+POST joint=1 compactq=1
+ROW pack2 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=47 pgroup=1
+POST joint=1 compactq=1
+ROW pack3 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=6 n=33 m=65 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=94 pgroup=1
+POST joint=1 compactq=1
+ROW pack3 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=6 n=33 m=65 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=94 pgroup=1
+POST joint=1 compactq=1
+ROW pack4 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=0
+ROW pack4 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=0
+ROW pack5 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=8 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack5 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=8 n=8 m=16 workers=39
+GRID keyfirst=1 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack6 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=4 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=12 pgroup=1
+POST joint=1 compactq=1
+ROW pack6 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=4 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=12 pgroup=4
+POST joint=1 compactq=1
+ROW pack7 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=3 n=4 m=8 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=16 pgroup=1
+POST joint=1 compactq=1
+ROW pack7 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=3 n=4 m=8 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=16 pgroup=3
+POST joint=1 compactq=1
+ROW pack8 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=10 n=1 m=2 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack8 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=10 n=1 m=2 workers=39
+GRID keyfirst=1 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack9 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=56 pgroup=1
+POST joint=1 compactq=1
+ROW pack9 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=56 pgroup=1
+POST joint=1 compactq=1
+ROW pack10 lookup/packplain
+PLAN mode=packplain rev=1 stripe=0 slots=0 fuse=0 group=6 n=13 m=25 workers=39
+GRID keyfirst=0 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack10 lookup/auto
+PLAN mode=auto rev=1 stripe=0 slots=0 fuse=0 group=6 n=13 m=25 workers=39
+GRID keyfirst=1 batchfirst=0 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack1 packio
+PLAN mode=packio rev=1 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=10 pgroup=1
+POST joint=0 compactq=1
+ROW pack1 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=8 n=6 m=12 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=10 pgroup=1
+POST joint=1 compactq=1
+ROW pack2 packio
+PLAN mode=packio rev=1 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=47 pgroup=1
+POST joint=0 compactq=1
+ROW pack2 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=4 n=16 m=32 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=47 pgroup=1
+POST joint=1 compactq=1
+ROW pack3 packio
+PLAN mode=packio rev=1 stripe=0 slots=0 fuse=0 group=6 n=33 m=65 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=94 pgroup=1
+POST joint=0 compactq=1
+ROW pack3 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=6 n=33 m=65 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=94 pgroup=1
+POST joint=1 compactq=1
+ROW pack4 packio
+PLAN mode=packio rev=1 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=0 compactq=0
+ROW pack4 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=9 n=7 m=14 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=0 pgroup=1
+POST joint=1 compactq=0
+ROW pack6 packio
+PLAN mode=packio rev=1 stripe=0 slots=0 fuse=0 group=4 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=12 pgroup=4
+POST joint=0 compactq=1
+ROW pack6 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=4 n=8 m=16 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=12 pgroup=4
+POST joint=1 compactq=1
+ROW pack7 packio
+PLAN mode=packio rev=1 stripe=0 slots=0 fuse=0 group=3 n=4 m=8 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=16 pgroup=3
+POST joint=0 compactq=1
+ROW pack7 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=3 n=4 m=8 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=16 pgroup=3
+POST joint=1 compactq=1
+ROW pack9 packio
+PLAN mode=packio rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=56 pgroup=1
+POST joint=0 compactq=1
+ROW pack9 reverse
+PLAN mode=reverse rev=1 stripe=0 slots=0 fuse=0 group=8 n=32 m=64 workers=39
+GRID keyfirst=0 batchfirst=1 grouped=0 wide=0 compact=56 pgroup=1
+POST joint=1 compactq=1

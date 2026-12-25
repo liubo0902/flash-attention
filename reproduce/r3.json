@@ -1,0 +1,242 @@
+[
+ {
+  "case": "r640_384",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r640_448",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r640_512",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r640_576",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_640",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_704",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_768",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_832",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r1024_768",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r1024_832",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r2560_2496",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r2560_2497",
+  "modes": [
+   "finalbase",
+   "ordered",
+   "stripe",
+   "reverse",
+   "head",
+   "optfull",
+   "upstream"
+  ],
+  "n": 42,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 5
+ }
+]

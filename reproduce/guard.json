@@ -1,0 +1,578 @@
+[
+ {
+  "case": "guard4_1280_1088",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard4_1280_1215",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard5_1024_832",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard5_1024_959",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard6_896_704",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard6_896_831",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard7_768_576",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard7_768_703",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard8_640_448",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard8_640_575",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard9_640_448",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard9_640_575",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard10_512_320",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard10_512_447",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard12_512_320",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard12_512_447",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard13_384_192",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard13_384_319",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard16_384_192",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard16_384_319",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard20_256_191",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2304_2176",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2304_2240",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2304_2241",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2432_2304",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2432_2368",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2432_2369",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2560_2432",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2560_2496",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2560_2497",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2688_2560",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2688_2624",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2688_2625",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2816_2688",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2816_2752",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ },
+ {
+  "case": "guard2_2816_2753",
+  "modes": [
+   "finalbase",
+   "head",
+   "optfull"
+  ],
+  "n": 16,
+  "rep": 6,
+  "cards": [
+   0,
+   1,
+   2
+  ],
+  "checks": 3
+ }
+]

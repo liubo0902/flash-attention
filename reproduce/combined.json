@@ -1,0 +1,1412 @@
+[
+ {
+  "case": "training-02-1",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-2",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-3",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-4",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-5",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-6",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-9",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-12",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-15",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-18",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-21",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-24",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-27",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-02-30",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-3",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-6",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-9",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-12",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-15",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-18",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-21",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-24",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-27",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-03-30",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-3",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-6",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-9",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-12",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-15",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-18",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-21",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-24",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-27",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-04-30",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-3",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-6",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-7",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-8",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-9",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-10",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-11",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-12",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-15",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-18",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-21",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-24",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-27",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "training-05-30",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r640_384",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r640_448",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r640_512",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r640_576",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_640",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_704",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_768",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r896_832",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r1024_768",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r1024_832",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r2560_2496",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "r2560_2497",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "mha4k",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "mha8k",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "mha8kb",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "mha16k",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 3,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "gqa4k",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "gqa2k",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "gqa2kb",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "gqa8k",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "f2",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "f3",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "f4",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "f5",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "raw1",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "raw2",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "raw3",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "raw4",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "stripeA",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "stripeB",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "stripeC",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack1",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack2",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack3",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack4",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack5",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack6",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack7",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack8",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack9",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "pack10",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "ragged",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "asymfp",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ },
+ {
+  "case": "mha_fp",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   1
+  ],
+  "checks": 5
+ },
+ {
+  "case": "mha1",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   2
+  ],
+  "checks": 5
+ },
+ {
+  "case": "narrow",
+  "modes": [
+   "finalbase",
+   "upstream",
+   "optfull",
+   "head"
+  ],
+  "n": 12,
+  "rep": 6,
+  "cards": [
+   0
+  ],
+  "checks": 5
+ }
+]
